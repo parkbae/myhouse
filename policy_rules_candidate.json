@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:19:07.531Z",
+  "generatedAt": "2026-12-01T09:38:29.361Z",
   "candidateOnly": true,
   "requiresHumanReview": true,
   "warning": "이 파일의 후보값은 자동 확정값이 아닙니다. 공식자료를 사람이 확인한 뒤 policy_rules.json에 수동 반영하세요.",
@@ -61,7 +61,7 @@
     {
       "key": "fsc_dsr_stress",
       "field": "dsr, purchase_mortgage_cap, ltv",
-      "status": "failed",
+      "status": "manual_check_required",
       "officialAgency": "금융위원회",
       "sourceUrl": "https://www.fsc.go.kr",
       "sourcePathHint": "금융위원회 > 보도자료 / 정책자료 / 주요정책문답",
@@ -132,7 +132,7 @@
       },
       "matchedSnippets": [
         "보기 BETA 어떤 지급유형이 맞을지 고민될 때? AI가 분석하는 나만의 맞춤 대출 상품 재무상황입력을 입력하면 최적상품 즉시 추천해드려요! HF 상품 전체보기 보금자리론 만기까지 변동 없는 고정금리 정부 지원 주택담보대출 최저 {{(bogeum?.listBgmlBasisRatSvo[0].ebgmBasisRat - 1).toFixed(1)}}% 최대 4.2억 최장 50년 주택연금 내 집에 살면서 평생 연금 수령 국가가 100% 지급을",
-        "gRvewInfo[0].mmPyatAmt | f_currency}}원 지급방식 {{itm.info.listRgRvewInfo[0].pnsnGvMethNm}} 담보주택가격 {{itm.info.listRgRvewInfo[0].aprsEvalAmt | f_amount_kr}} 신청정보요약 {{('0' + (index + 1)).slice(-2)}} {{item.trkrPrgsStNm}} {{item.cmplDy | f_date_slash}"
+        "gRvewInfo[0].mmPyatAmt | f_currency}}원 지급방식 {{itm.info.listRgRvewInfo[0].pnsnGvMethNm}} 담보주택가격 {{itm.info.listRgRvewInfo[0].aprsEvalAmt | f_amount_kr}} {{('0' + (index + 1)).slice(-2)}} {{item.trkrPrgsStNm}} {{item.cmplDy | f_date_slash}} {{itm"
       ],
       "missingFields": [
         "policy_loans.bogeumjari"
@@ -176,7 +176,7 @@
     {
       "key": "verify_url_DSR_스트레스",
       "field": "",
-      "status": "failed",
+      "status": "manual_check_required",
       "officialAgency": "금융위원회 / 국토교통부 / 주택도시기금 / 한국은행",
       "sourceUrl": "https://fsc.go.kr",
       "sourcePathHint": "DSR_스트레스 공식 확인 시작점",
