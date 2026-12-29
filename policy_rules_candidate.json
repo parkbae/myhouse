@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:24:29.189Z",
+  "generatedAt": "2026-12-29T03:18:27.605Z",
   "candidateOnly": true,
   "requiresHumanReview": true,
   "warning": "이 파일의 후보값은 자동 확정값이 아닙니다. 공식자료를 사람이 확인한 뒤 policy_rules.json에 수동 반영하세요.",
@@ -28,15 +28,33 @@
     {
       "key": "bok_mortgage_average_rate",
       "field": "market_rates.mortgage.actual_avg",
-      "status": "manual_check_required",
+      "status": "candidate_extracted",
       "officialAgency": "한국은행",
       "sourceUrl": "https://www.bok.or.kr",
       "sourcePathHint": "한국은행 > 보도자료 > 금융기관 가중평균금리",
       "candidateOnly": true,
       "candidateValues": {
-        "numericMentions": []
+        "numericMentions": [
+          "2",
+          "2026.10",
+          "21",
+          "2026년",
+          "11",
+          "3.73%",
+          "0.11%",
+          "4.83%",
+          "0.19%",
+          "2.45%",
+          "2026.12",
+          "26.10",
+          "29",
+          "12"
+        ]
       },
-      "matchedSnippets": [],
+      "matchedSnippets": [
+        "2. 계정과목 및 분석지표 해설 III. 통... 2026.10.21 상세보기 보도자료 이전 BOK 보도자료 보기 다음 BOK 보도자료 보기 2026년 11월 금융기관 가중평균금리 □ 2026년 11월중 예금은행의 신규취급액 기준 저축성수신금리는 연 3.73%로 전월대비 0.11%p 상승하였으며, 대출금리는 연 4.83%로 전월대비 0.19%p 상승 ― 2026년 11월말 잔액 기준 총수신금리는 연 2.45%로 전월말대비... 2026.12.2",
+        "26.10.21 상세보기 보도자료 이전 BOK 보도자료 보기 다음 BOK 보도자료 보기 2026년 11월 금융기관 가중평균금리 □ 2026년 11월중 예금은행의 신규취급액 기준 저축성수신금리는 연 3.73%로 전월대비 0.11%p 상승하였으며, 대출금리는 연 4.83%로 전월대비 0.19%p 상승 ― 2026년 11월말 잔액 기준 총수신금리는 연 2.45%로 전월말대비... 2026.12.29 상세보기 2026년 12월 기업경기조사 결"
+      ],
       "missingFields": [
         "market_rates.mortgage.actual_avg"
       ],
